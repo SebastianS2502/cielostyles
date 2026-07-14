@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cielo Stylos — Salón de Belleza</title>
+<meta name="description" content="Cielo Stylos, tu salón de belleza. Estilo con un toque celestial. Agenda tu cita hoy.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Tenor+Sans&family=Bad+Script&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<!-- Sparkle field (decorative, fixed) -->
+<div class="sparkle-field" aria-hidden="true">
+  <span class="sparkle s1">✦</span>
+  <span class="sparkle s2">✦</span>
+  <span class="sparkle s3">✦</span>
+  <span class="sparkle s4">✦</span>
+</div>
+
+<!-- NAV -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a href="#inicio" class="brand">
+      <img src="./media/logo.png" alt="Cielo Stylos" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#galeria" class="nav-link">Galería</a>
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#resenas" class="nav-link">Reseñas</a>
+      <a href="#agenda" class="nav-link">Reserva</a>
+      <a href="#contacto" class="nav-link">Contáctanos</a>
+    </nav>
+
+    <a href="#agenda" class="btn-nav-cta">Agenda</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- 1. INICIO -->
+<section id="inicio" class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow reveal">Cielo Stylos</p>
+    <h1 class="hero-title reveal">
+      Tu belleza,<br>
+      <span class="gold-text">a la altura del cielo</span>
+    </h1>
+    <p class="hero-script reveal">estilo &amp; elegancia</p>
+    <p class="hero-sub reveal">Una experiencia cálida, personalizada y llena de detalle. Bienvenida a tu momento.</p>
+    <div class="hero-actions reveal">
+      <a href="#agenda" class="btn-primary">📅 Agendar Cita Ahora</a>
+      <a href="#galeria" class="btn-ghost">Ver Galería</a>
+    </div>
+  </div>
+  <a href="#galeria" class="scroll-cue" aria-label="Bajar a la galería">
+    <span class="scroll-cue-line"></span>
+  </a>
+</section>
+
+<!-- 2. GALERIA -->
+<section id="galeria" class="galeria-section">
+  <div class="container">
+    <p class="eyebrow reveal">Nuestro trabajo</p>
+    <h2 class="section-title reveal">Galería</h2>
+    <p class="section-sub reveal">Cada mirada cuenta una historia. Estos son algunos de nuestros trabajos favoritos.</p>
+
+    <div class="gallery-grid reveal">
+      <figure class="gallery-item span-2"><img src="./media/muestra1.png" alt="Trabajo Cielo Stylos 1" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="./media/muestra2.png" alt="Trabajo Cielo Stylos 2" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="./media/muestra3.png" alt="Trabajo Cielo Stylos 3" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="./media/muestra4.jpg" alt="Trabajo Cielo Stylos 4" loading="lazy"></figure>
+      <figure class="gallery-item span-2"><img src="./media/muestra5.jpg" alt="Trabajo Cielo Stylos 5" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="./media/muestra6.jpg" alt="Trabajo Cielo Stylos 6" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="./media/muestra7.jpg" alt="Trabajo Cielo Stylos 7" loading="lazy"></figure>
+      <figure class="gallery-item span-2"><img src="./media/muestra8.jpg" alt="Trabajo Cielo Stylos 8" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SERVICIOS -->
+<section id="servicios" class="servicios-section">
+  <div class="container">
+    <p class="eyebrow reveal">Lo que hacemos</p>
+    <h2 class="section-title reveal">Servicios</h2>
+    <p class="section-sub reveal">Un menú pensado para realzar tu estilo natural, de raíz a puntas.</p>
+
+    <div class="servicios-grid">
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">✂️</span>
+        <h3>Corte &amp; Estilo</h3>
+        <p>Cortes a medida y peinados para toda ocasión, adaptados a tu tipo de rostro y textura de cabello.</p>
+      </article>
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">🎨</span>
+        <h3>Color &amp; Balayage</h3>
+        <p>Técnicas de coloración e iluminación con productos de alta gama para un color duradero y saludable.</p>
+      </article>
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">💅</span>
+        <h3>Manicure &amp; Pedicure</h3>
+        <p>Cuidado completo de manos y pies, esmaltado semipermanente y diseños personalizados.</p>
+      </article>
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">🧖‍♀️</span>
+        <h3>Tratamientos Faciales</h3>
+        <p>Limpieza profunda, hidratación y tratamientos anti-edad para una piel radiante.</p>
+      </article>
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">💫</span>
+        <h3>Keratina &amp; Alisado</h3>
+        <p>Tratamientos de alisado y reconstrucción capilar para un cabello liso, brillante y manejable.</p>
+      </article>
+      <article class="servicio-card reveal">
+        <span class="servicio-icon">👰</span>
+        <h3>Novias &amp; Eventos</h3>
+        <p>Maquillaje y peinado profesional para bodas, quinceañeras y ocasiones especiales.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. RESEÑAS -->
+<section id="resenas" class="resenas-section">
+  <div class="container">
+    <p class="eyebrow reveal">Testimonios</p>
+    <h2 class="section-title reveal">Reseñas</h2>
+    <p class="section-sub reveal">La confianza de nuestras clientas es nuestro mejor reflejo.</p>
+
+    <div class="resenas-track-wrap reveal">
+      <div class="resenas-track" id="resenasTrack">
+        <article class="resena-card">
+          <div class="stars">★★★★★</div>
+          <p class="resena-text">"Quiero agradecer profundamente a Cielito y su maravilloso equipo por todo el amor, profesionalismo y dedicación que brindan en cada cliente."</p>
+          <p class="resena-autor">— Mafe Gonzales.</p>
+        </article>
+        <article class="resena-card">
+          <div class="stars">★★★★★</div>
+          <p class="resena-text">"Siempre tengo una experiencia increíble en Cielostylos. Viajo desde Pereira solo para atenderme con ellos, porque siempre dejan mi cabello hermoso. El servicio, la atención y los resultados son simplemente espectaculares. ¡Totalmente recomendados!"</p>
+          <p class="resena-autor">— Angeline Velasco</p>
+        </article>
+        <article class="resena-card">
+          <div class="stars">★★★★★</div>
+          <p class="resena-text">"Gracias a Cielo y a su excelente equipo de trabajo!! Son unas personas maravillosas, con una gran calidad humana y dispuestas a servir siempre,  sus procesos son altamente profesionales y de gran calidad !!  No solo te dejan el cabello maravilloso sino que su amabilidad y entrega hacen que uno se sienta como en casa!! Dios los bendiga siempre !! Los llevo en el corazón ♥️"</p>
+          <p class="resena-autor">— Christi Mojica.</p>
+        </article>
+        <article class="resena-card">
+          <div class="stars">★★★★★</div>
+          <p class="resena-text">"Me fascina el salón. Gracias a su trabajo estoy recuperando mi cabello.
+El personal es increíble, los tratamientos que ofrecen, todo!"</p>
+          <p class="resena-autor">— Silvana Salazar.</p>
+        </article>
+      </div>
+      <div class="resenas-dots" id="resenasDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. RESERVA / AGENDA -->
+<section id="agenda" class="agenda-section">
+  <div class="agenda-glow" aria-hidden="true"></div>
+  <div class="container">
+    <p class="eyebrow reveal">Reserva</p>
+    <h2 class="section-title reveal">Agenda tu Cita</h2>
+    <div class="calendly-cta reveal">
+      <p class="calendly-description">Reserva tu turno de manera rápida y sencilla. Elige el día y la hora que mejor te convenga y te esperamos en Cielo Stylos.</p>
+      <a href="#" class="btn-primary btn-large" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/suarezdeviajuansebastian/reserva-tu-turno-puissante-beauty-salon'});return false;">
+        📅 Agendar Cita Ahora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Calendly assets -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+<!-- 6. CONTACTO / REDES -->
+<footer id="contacto" class="contacto-section">
+  <div class="container contacto-inner">
+    <div class="contacto-brand">
+      <img src="./media/logo.png" alt="Cielo Stylos" class="footer-logo">
+      <p class="hero-script small">estilo &amp; elegancia</p>
+    </div>
+
+    <div class="contacto-grid">
+      <div class="contacto-col">
+        <h4>Contáctanos</h4>
+        <p><a href="tel:+573169329019">📞 +57 316 9329019</a></p>
+        <p><a href="cielostylosficial@gmail.com">✉️ cielostylosficial@gmail.com</a></p>
+        <p>📍 Calle. 123 #47-55, Bogotá, Colombia</p>
+      </div>
+      <div class="contacto-col">
+        <h4>Horario</h4>
+        <p>Lun – Vie: 9:00am – 7:00pm</p>
+        <p>Sábado: 9:00am – 5:00pm</p>
+        <p>Domingo: Cerrado</p>
+      </div>
+      <div class="contacto-col">
+        <h4>Síguenos</h4>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Instagram">IG</a>
+          <a href="#" class="social-btn" aria-label="Facebook">FB</a>
+          <a href="#" class="social-btn" aria-label="TikTok">TT</a>
+          <a href="#" class="social-btn" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Cielo Stylos. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="./javascript/script.js"></script>
+</body>
+</html>
